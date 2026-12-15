@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Tessitore | Environmental Consulting</title>
+  <meta name="description" content="Portfolio of Ryan Tessitore, UMass Amherst resource economics student: a data-driven study of environmental consulting services in the U.S.">
+  <meta name="theme-color" content="#17301f">
+  <meta property="og:title" content="Ryan Tessitore | Environmental Consulting">
+  <meta property="og:description" content="A data-driven study of environmental consulting services in the U.S.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Résumé</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="home">
+    <section class="hero" aria-labelledby="purpose">
+      <h1 id="purpose">AI and the Future of My Industry</h1>
+      <p class="byline">by Ryan Tessitore</p>
+    </section>
+
+    <div class="wrap intro">
+      <p>The purpose of this site is to showcase the research I have conducted over the last several months on the environmental consulting industry. I compiled a research report that explores the growth of the industry and its establishments, how the national average compares to Massachusetts, and inflation-adjusted pay data.</p>
+      <p>While the data in this report will be useful to establishments projecting employment and wage growth, the underlying goal of this project is to investigate the use of generative AI in the environmental consulting industry. Generative AI is a new tool being adopted across many professions, and environmental consulting is still in the early stages of adopting it. This report examines how AI is projected to affect the industry, what types of work AI is being asked to do, and how it will affect employment going forward for both novice and experienced workers. Firms in the industry can use this report to see how extensively AI is projected to be used, with examples from similar fields and an interview with one of the first generative AI permitting start-ups serving environmental consultants and developers.</p>
+    </div>
+
+    <section class="record-wrap" aria-labelledby="record-title">
+      <div class="wrap">
+        <h2 id="record-title" class="record-title">The industry on record</h2>
+        <table class="record-big">
+          <tbody>
+            <tr><th scope="row">Industry</th><td><span class="v">Environmental consulting services</span></td></tr>
+            <tr><th scope="row">Region</th><td><span class="v">United States</span><span class="n">National data</span></td></tr>
+            <tr><th scope="row">NAICS code</th><td><span class="v">541620</span><span class="n">Not yet confirmed at census.gov/naics</span></td></tr>
+            <tr><th scope="row">Employment</th><td><span class="v count" data-target="101946" data-prefix="">101,946</span><span class="n">2024, private ownership. Source: BLS QCEW</span></td></tr>
+            <tr><th scope="row">Establishments</th><td><span class="v count" data-target="15496" data-prefix="">15,496</span><span class="n">2024, private ownership. Source: BLS QCEW</span></td></tr>
+            <tr><th scope="row">Average annual pay</th><td><span class="v count" data-target="95572" data-prefix="$">$95,572</span><span class="n">2024, private ownership. Source: BLS QCEW</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="contact-block" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:ryan.tessitore@gmail.com"><span>Email</span><span>ryan.tessitore@gmail.com</span></a></li>
+          <li><a href="https://www.linkedin.com/in/ryan-tessitore" target="_blank" rel="noopener"><span>LinkedIn</span><span>linkedin.com/in/ryan-tessitore</span></a></li>
+          <li><a href="https://github.com/rtessitore-coder" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/rtessitore-coder</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ryan Tessitore, UMass Amherst</span>
+      <a href="projects.html">Industry study</a>
+    </div>
+  </footer>
+<script>
+(function () {
+  var els = document.querySelectorAll('.count');
+  if (!els.length || !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function fmt(n, p) { return p + Math.round(n).toLocaleString('en-US'); }
+  function run(el) {
+    var t = +el.dataset.target, p = el.dataset.prefix || '', d = 1800, s = null;
+    function step(ts) {
+      if (s === null) s = ts;
+      var k = Math.min((ts - s) / d, 1), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(t * e, p);
+      if (k < 1) requestAnimationFrame(step); else el.textContent = fmt(t, p);
+    }
+    el.textContent = fmt(0, p);
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } });
+  }, { threshold: 0.6 });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>

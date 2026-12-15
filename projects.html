@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Ryan Tessitore</title>
+  <meta name="description" content="Industry study: environmental consulting services in the U.S., with report, slides and charts.">
+  <meta name="theme-color" content="#17301f">
+  <meta property="og:title" content="Projects | Ryan Tessitore">
+  <meta property="og:description" content="Industry study of environmental consulting services in the U.S.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="resume.html">Résumé</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Projects</h1>
+
+      <article class="project" aria-labelledby="study-title">
+        <h2 id="study-title">Generative AI and the U.S. Environmental Consulting Services Industry</h2>
+        <p>Industry study for RESECON 490AI, UMass Amherst, Fall 2026. Industry: environmental consulting services, NAICS 541620.</p>
+
+        <p>This study examines environmental consulting services, NAICS 541620, in the United States, with Massachusetts as a comparison area. Using Bureau of Labor Statistics data, it finds that private employment rose from 89,086 in 2020 to 101,946 in 2024, an increase of 14.4%. In 2024 the industry had 15,496 establishments, and average annual pay was $95,572. Adjusted for inflation, average pay fell 2.0% from 2015 to 2024. Massachusetts is a small part of the industry, with 418 establishments and 3,348 employees in 2024, but its average pay was higher, at $109,613. I place the industry between growth and maturity; this is my own judgment, because no source assigns a stage. The main finding is a prediction, not a measurement: generative AI will make entry-level consultants more efficient, but only firms that can afford the tools will give them access, so employment can keep rising while the number of establishments stops growing or falls. No study has measured this in environmental consulting itself. The evidence comes from other fields and from an interview with a co-founder of an AI permitting company. National data from 2020 to 2024 do not support the prediction, because establishments grew faster than employment, and those data predate widespread use of generative AI.</p>
+
+        <ul class="project-links">
+          <li><a href="report.pdf">Report (PDF)</a></li>
+          <li><a href="assets/central_chart.png">Chart (PNG)</a></li>
+        </ul>
+
+        <figure class="chart-slot" aria-label="Chart">
+          <img src="assets/central_chart.png" alt="Line chart, U.S. private-sector environmental consulting services (NAICS 541620), 2020 to 2024, indexed to 2020 = 100. Establishments reach 120.8 and employment 114.4 by 2024." style="max-width:100%;height:auto">
+          <figcaption>U.S. private employment and establishments, NAICS 541620, indexed to 2020 = 100. Source: BLS QCEW.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ryan Tessitore, UMass Amherst</span>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
